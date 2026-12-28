@@ -1,20 +1,20 @@
 class Vanitor < Formula
   desc "Fast vanity address generator for Tor v3 onion services (CPU and GPU)"
   homepage "https://github.com/h4nz4/vanitor"
-  version "0.2.2"
+  version "0.2.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/h4nz4/vanitor/releases/download/v0.2.2/vanitor-v0.2.2-macos-arm64.tar.gz"
-      sha256 "555cecabf7f3d99637c7d5d870c4a69467914848a6fed2452db56863807bdc16"
+      url "https://github.com/h4nz4/vanitor/releases/download/v0.2.3/vanitor-v0.2.3-macos-arm64.tar.gz"
+      sha256 "e2d82062334ff87457c8ba889172fa032a771136c60510763263b02c543bee78"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/h4nz4/vanitor/releases/download/v0.2.2/vanitor-v0.2.2-linux-x64.tar.gz"
-      sha256 "a2c4999dd13be80c1aea0351c3fbf150e4747a071dba5a3c5d34f92789845003"
+      url "https://github.com/h4nz4/vanitor/releases/download/v0.2.3/vanitor-v0.2.3-linux-x64.tar.gz"
+      sha256 "c3c9b1785160b5a5fd06a338c413828d68d9ce582a86c0e531e5c9550e626354"
     end
   end
 
